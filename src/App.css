@@ -613,3 +613,10 @@ a:hover {
         grid-template-columns: 1fr;
     }
 }
+
+/* Tier 1 extension: the derived "Showing X of Y projects" line */
+.projects-count {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: var(--spacing-sm);
+}
